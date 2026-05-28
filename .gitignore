@@ -1,0 +1,19 @@
+# Ảnh QR và kết quả (dữ liệu riêng tư)
+QR/
+*.xlsx
+*.xls
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
